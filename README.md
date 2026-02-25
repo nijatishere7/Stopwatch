@@ -1,16 +1,34 @@
-# React + Vite
+⏱️ Precision React Stopwatch
+Bu layihə, React.js-in useRef və useEffect hook-larından istifadə edərək hazırlanmış, yüksək dəqiqliyə malik modern bir saniyəölçəndir. Layihə həm funksionallığı, həm də minimalist dizaynı ilə seçilir.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🛠 Texnoloji Stack
+React.js - UI və state idarəetməsi.
 
-Currently, two official plugins are available:
+Tailwind CSS - Tam responsiv dizayn və modern vizual effektlər.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+React Icons - İdarəetmə düymələri üçün (Vsc icons).
 
-## React Compiler
+JavaScript (Date.now()) - Maksimum dəqiqlik üçün vaxtın hesablanması.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+💡 Niyə Date.now()?
+Bu layihədə sadə bir counter (sayğac) əvəzinə Date.now() və startTimeRef istifadə edilmişdir. Bu metod:
 
-## Expanding the ESLint configuration
+JavaScript-dəki setInterval gecikmələrindən (drift) təsirlənmir.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Brauzer tab-ı arxa plana keçdikdə belə vaxtın dəqiq hesablanmasını təmin edir.
+
+✨ Xüsusiyyətlər
+High Precision: Milisaniyə dəqiqliyi ilə real vaxt izləmə.
+
+Responsive Design: * Desktop: text-9xl ölçüsündə geniş və oxunaqlı rəqəmlər.
+
+Mobile: Kiçik ekranlarda avtomatik daralan və mərkəzləşən grid sistemi.
+
+Interactive UI: * Düymələrdə hover və active effektləri.
+
+Reset düyməsi üçün ikon animasiyası.
+
+Clean Code: useRef sayəsində lazımsız "re-render"lərin qarşısının alınması və performansın artırılması.
+
+📱 Ekran Görüntüləri
+Layihənin mobil və masaüstü görünüşü üçün xüsusi olaraq grid-cols-3 tənzimləməsi aparılmışdır.
