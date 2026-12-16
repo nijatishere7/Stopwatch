@@ -1,34 +1,56 @@
-⏱️ Precision React Stopwatch
-Bu layihə, React.js-in useRef və useEffect hook-larından istifadə edərək hazırlanmış, yüksək dəqiqliyə malik modern bir saniyəölçəndir. Layihə həm funksionallığı, həm də minimalist dizaynı ilə seçilir.
+# React Stopwatch
 
-🛠 Texnoloji Stack
-React.js - UI və state idarəetməsi.
+Stopwatch with start, stop and reset, accurate to hundredths of a second, built with React hooks.
 
-Tailwind CSS - Tam responsiv dizayn və modern vizual effektlər.
+## Project Overview
 
-React Icons - İdarəetmə düymələri üçün (Vsc icons).
+**React Stopwatch** is a single-screen timer that shows minutes, seconds and hundredths. It keeps time from the system clock, so pausing and resuming never drifts.
 
-JavaScript (Date.now()) - Maksimum dəqiqlik üçün vaxtın hesablanması.
+This project was designed and developed end-to-end, including the timing logic with `useRef` and `useEffect` and the timer interface.
 
-💡 Niyə Date.now()?
-Bu layihədə sadə bir counter (sayğac) əvəzinə Date.now() və startTimeRef istifadə edilmişdir. Bu metod:
+## Tech Stack
 
-JavaScript-dəki setInterval gecikmələrindən (drift) təsirlənmir.
+### Frontend
+- React 19
+- Vite
+- Tailwind CSS v4
+- React Icons
 
-Brauzer tab-ı arxa plana keçdikdə belə vaxtın dəqiq hesablanmasını təmin edir.
+### Hosting
+- Vercel
 
-✨ Xüsusiyyətlər
-High Precision: Milisaniyə dəqiqliyi ilə real vaxt izləmə.
+## How It Works
 
-Responsive Design: * Desktop: text-9xl ölçüsündə geniş və oxunaqlı rəqəmlər.
+1. Start saves `Date.now() - elapsedTime` in a ref, so a resumed timer continues where it stopped.
+2. While running, an interval updates the elapsed time every 10 ms; the effect clears it on stop.
+3. Elapsed milliseconds are formatted as `MM : SS : hundredths` with zero padding.
 
-Mobile: Kiçik ekranlarda avtomatik daralan və mərkəzləşən grid sistemi.
+## Platform Features
 
-Interactive UI: * Düymələrdə hover və active effektləri.
+### Timer
+- Start, stop (pause) and reset
+- Resume without losing time
+- Clock-based timing, not tick counting
+- Interval cleaned up on stop and unmount
 
-Reset düyməsi üçün ikon animasiyası.
+### Interface
+- Large digit display with Min / Sec / Ms labels
+- Icon buttons with tooltips
 
-Clean Code: useRef sayəsində lazımsız "re-render"lərin qarşısının alınması və performansın artırılması.
+## Main Pages
 
-📱 Ekran Görüntüləri
-Layihənin mobil və masaüstü görünüşü üçün xüsusi olaraq grid-cols-3 tənzimləməsi aparılmışdır.
+### App
+- `/` — Stopwatch
+
+## Quick Start
+
+Requires **Node.js 20+**.
+
+```powershell
+npm install
+npm run dev              # http://localhost:5173
+```
+
+## Author
+
+**Nijat Allahverdiyev** — Full Stack Developer
